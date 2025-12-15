@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emertxe ECEP Interactive Learning</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-left">
+        <div class="avatar" aria-hidden> S </div>
+        <h1 class="logo">Emertxe ECEP — Interactive</h1>
+      </div>
+      <nav class="nav">
+        <a href="#landing" data-route>Home</a>
+        <a href="#roadmap" data-route>Roadmap</a>
+        <a href="#projects" data-route>Projects</a>
+        <a href="#progress" data-route>Progress</a>
+        <a href="#resources" data-route>Resources</a>
+        <a href="#careers" data-route>Careers</a>
+      </nav>
+      <div class="header-right">
+        <div class="user-greeting" id="user-greeting">Welcome, Surya</div>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="landing" class="panel active">
+      <div class="hero">
+        <h2>Embedded Systems Curriculum — Interactive</h2>
+        <h3 id="hero-greeting" class="hero-greeting">Welcome, Surya</h3>
+        <p class="lead">Full Emertxe ECEP syllabus (Modules 1–9) converted into an interactive, responsive learning platform. Track progress locally and explore projects, resources, and career paths.</p>
+        <div class="cta-row">
+          <a href="#roadmap" class="btn" data-route>Explore Roadmap</a>
+          <a href="#projects" class="btn ghost" data-route>View Projects</a>
+        </div>
+      </div>
+
+      <div class="highlights">
+        <div class="card">
+          <h3>Self-paced</h3>
+          <p>Use your platform and tools; progress saved locally.</p>
+        </div>
+        <div class="card">
+          <h3>Project-focused</h3>
+          <p>Capstone and advanced projects mapped to career-ready skills.</p>
+        </div>
+        <div class="card">
+          <h3>Career Mapped</h3>
+          <p>Roles, skills, and salary guidance for India market.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="panel">
+      <h2>Roadmap — Syllabus</h2>
+      <div id="modules-container" class="modules-grid">
+        <!-- Modules rendered by JS -->
+      </div>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Projects</h2>
+      <div id="projects-container" class="projects-list"></div>
+    </section>
+
+    <section id="progress" class="panel">
+      <h2>Progress Tracker</h2>
+      <div class="progress-overview">
+        <div class="overall">
+          <h3>Overall Completion</h3>
+          <div class="progress-bar"><div id="overall-bar" class="fill" style="width:0%"></div></div>
+          <div id="overall-percent">0%</div>
+        </div>
+        <div class="progress-actions">
+          <button id="reset-progress" class="btn ghost">Reset Progress</button>
+        </div>
+      </div>
+      <div id="per-module-progress" class="modules-progress"></div>
+    </section>
+
+    <section id="resources" class="panel">
+      <h2>Resources</h2>
+      <div id="resources-container"></div>
+    </section>
+
+    <section id="careers" class="panel">
+      <h2>Careers & Packages</h2>
+      <div id="careers-container" class="careers-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Built for learning. Data stored locally. Ready for GitHub Pages.</small>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

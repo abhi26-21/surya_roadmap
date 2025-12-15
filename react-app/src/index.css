@@ -1,0 +1,11 @@
+
+/* Minimal CSS fallback when using Tailwind via CDN */
+:root{--accent:#0ea5a4;--muted:#475569}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,sans-serif}
+.container{max-width:1100px;margin:0 auto;padding:16px}
+.card{background:white;border-radius:8px;padding:16px;border:1px solid #eef2f7}
+.avatar{width:40px;height:40px;border-radius:9999px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#34d399,#60a5fa);color:white;font-weight:600}
+.btn-primary{background:var(--accent);color:white;padding:8px 12px;border-radius:8px}
+.btn-ghost{border:1px solid #e6eef6;color:#334155;padding:8px 12px;border-radius:8px}
+.muted{color:var(--muted)}
+
